@@ -2,6 +2,8 @@
 
 **Status:** Completed — a finished front-end piece, not under active development.
 
+**Live:** [ahmed-abdelzaher-92.github.io/furniro](https://ahmed-abdelzaher-92.github.io/furniro/)
+
 ## Overview
 
 A furniture store front end, built from a design into a working page with plain HTML, CSS and JavaScript. No framework and no build step.
