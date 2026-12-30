@@ -1,8 +1,10 @@
 # Furniro — Furniture Store Front End
 
-A furniture store front end, built from a design into a working page with plain HTML, CSS and JavaScript. No framework and no build step.
+**Status:** Completed — a finished front-end piece, not under active development.
 
 ## Overview
+
+A furniture store front end, built from a design into a working page with plain HTML, CSS and JavaScript. No framework and no build step.
 
 The page shows the store as a customer would meet it: a hero, the room categories, the product grid with filters, the gallery, buying tips and a newsletter block, with a cart and a wishlist that keep a count.
 
